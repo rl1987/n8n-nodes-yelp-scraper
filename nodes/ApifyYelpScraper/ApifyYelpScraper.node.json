@@ -1,0 +1,28 @@
+{
+	"node": "n8n-nodes-yelp-scraper",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Data & Storage"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.apify.com/platform/integrations/n8n"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://apify.com/rl1987/yelp-api-scraper"
+			}
+		]
+	},
+	"alias": [
+		"yelp",
+		"local business",
+		"reviews",
+		"business data",
+		"places",
+		"leads"
+	]
+}
